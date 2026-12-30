@@ -105,12 +105,14 @@ make clean   # remove build output
 
 ## See also
 
-Abuzz is one of three menu bar switches that look and work alike:
+Abuzz is one of three menu bar switches made for [@kern](https://github.com/kern)'s home desk setup. They look and work alike:
 
 | App | What it does |
 | --- | --- |
 | [Awake](https://github.com/kern/awake) | Keeps your MacBook running, even with the lid closed |
 | [Alight](https://github.com/kern/alight) | Turns Elgato lights on when your camera does |
+
+The rest of the setup is in [@kern's dotfiles](https://github.com/kern/dotfiles).
 
 ## License
 
