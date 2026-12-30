@@ -18,6 +18,8 @@
 
 Many soundbars and powered speakers switch themselves off when it's quiet, then miss the start of the next sound. Abuzz plays a very low, quiet tone that keeps them on.
 
+It was made for a [Polk MagniFi Mini AX](https://www.polkaudio.com/en-us/product/sound-bars/magnifi-mini-ax/300410-01-00-101.html) soundbar, but you can choose any of your Mac's sound outputs.
+
 - **Hard to hear.** The tone is 20 Hz, at the bottom edge of human hearing, and it fades in and out without clicks.
 - **Only the speakers you choose.** Switch to headphones and the tone stops at once. Switch back and it resumes.
 - **Lets your Mac sleep.** Playing audio normally keeps a Mac awake. Abuzz opts out of that.
